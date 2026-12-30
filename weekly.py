@@ -7,6 +7,7 @@ import sqlite3
 import sys
 import tempfile
 import urllib.request
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
 
@@ -21,6 +22,17 @@ ASSET_BASE = "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivisi
 USER_AGENT = "astrbot_plugin_TheDivision2_DataAPI/1.0 (+https://github.com/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI)"
 MIN_RELEASED_VENDORS = 10
 MIN_TOTAL_OFFERS = 50
+WEEK_RESET_UTC_HOUR = 8
+BEIJING_TZ = timezone(timedelta(hours=8))
+REQUIRED_META_FIELDS = (
+    "week",
+    "week_start",
+    "week_end",
+    "week_start_ts",
+    "week_end_ts",
+    "updated_at",
+    "updated_at_beijing",
+)
 REQUIRED_TRANSLATION_KEYS = (
     "thetower",
     "roybenitez",
@@ -481,7 +493,81 @@ def build_vendor(vendor, maps):
     }
 
 
+def parse_published_utc(value):
+    text = str(value or "").strip()
+    if not text:
+        return None
+    if text.endswith("Z"):
+        text = text[:-1]
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%dT%H:%M"):
+        try:
+            return datetime.strptime(text, fmt).replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+    return None
+
+
+def week_window(week):
+    day = datetime.strptime(str(week), "%Y-%m-%d").replace(tzinfo=timezone.utc)
+    start = day.replace(hour=WEEK_RESET_UTC_HOUR, minute=0, second=0, microsecond=0)
+    return start, start + timedelta(days=7)
+
+
+def format_beijing(dt, with_seconds=False):
+    if dt is None:
+        return ""
+    fmt = "%Y-%m-%d %H:%M:%S" if with_seconds else "%Y-%m-%d %H:%M"
+    return dt.astimezone(BEIJING_TZ).strftime(fmt)
+
+
+def read_existing_meta():
+    if not OUTPUT_FILE.is_file():
+        return {}
+    try:
+        payload = json.loads(OUTPUT_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return {}
+    meta = payload.get("meta") if isinstance(payload, dict) else None
+    return meta if isinstance(meta, dict) else {}
+
+
+def has_complete_meta(meta):
+    return isinstance(meta, dict) and all(key in meta for key in REQUIRED_META_FIELDS) and meta.get("week_end_ts") is not None
+
+
+def existing_expiry_ts(meta):
+    try:
+        value = meta.get("week_end_ts")
+        if value is not None:
+            return float(value)
+    except (TypeError, ValueError):
+        pass
+    try:
+        week = meta.get("week")
+        if week:
+            _, end = week_window(week)
+            return end.timestamp()
+    except Exception:
+        pass
+    return None
+
+
+def force_refresh_enabled():
+    return str(os.environ.get("FORCE_REFRESH", "")).strip().lower() in ("1", "true", "yes", "on")
+
+
 def main():
+    force_refresh = force_refresh_enabled()
+    now = datetime.now(timezone.utc)
+    existing_meta = read_existing_meta()
+    existing_complete = has_complete_meta(existing_meta)
+    existing_week = str(existing_meta.get("week") or "")
+    existing_expiry = existing_expiry_ts(existing_meta)
+
+    if not force_refresh and existing_complete and existing_expiry is not None and now.timestamp() < existing_expiry:
+        print(f"当前周数据未过期：week={existing_week}，过期时间={existing_meta.get('week_end')}（北京时间），跳过抓取")
+        return 0
+
     api = fetch_json(API_URL)
     if not api.get("success"):
         raise RuntimeError(f"ProtoTrack API returned failure: {api.get('error')}")
@@ -491,6 +577,15 @@ def main():
     week = data.get("week")
     if not week:
         raise RuntimeError("ProtoTrack API response missing data.week")
+    try:
+        start_dt, end_dt = week_window(week)
+    except ValueError as exc:
+        raise RuntimeError(f"invalid data.week: {week!r}") from exc
+
+    if existing_complete and not force_refresh and existing_week and week <= existing_week:
+        print(f"数据尚未刷新：现有 {existing_week}，API 仍返回 {week}，等待下次重试")
+        return 0
+
     released = [v for v in (data.get("vendors") or []) if v.get("status") == "released" and v.get("offers")]
     total_offers = sum(len(v.get("offers") or []) for v in released)
     if len(released) < MIN_RELEASED_VENDORS or total_offers < MIN_TOTAL_OFFERS:
@@ -510,22 +605,30 @@ def main():
     if missing_translations:
         raise RuntimeError(f"data.db translations missing required keys: {missing_translations}")
     vendors = [build_vendor(v, maps) for v in released]
-    published = [v.get("published_at") for v in (data.get("vendors") or []) if v.get("published_at")]
-    output = {
-        "meta": {
-            "week": week,
-            "source": "ProtoTrack.gg",
-            "updated_at": max(published) if published else "",
-            "data_revision": api.get("data_revision") or "",
-        },
-        "vendors": vendors,
+    published_values = [v.get("published_at") for v in (data.get("vendors") or []) if v.get("published_at")]
+    published_raw = max(published_values) if published_values else ""
+    published_dt = parse_published_utc(published_raw)
+    meta = {
+        "week": week,
+        "week_start": format_beijing(start_dt),
+        "week_end": format_beijing(end_dt),
+        "week_start_ts": int(start_dt.timestamp()),
+        "week_end_ts": int(end_dt.timestamp()),
+        "updated_at": published_raw,
+        "updated_at_beijing": format_beijing(published_dt, with_seconds=True) if published_dt else "",
+        "source": "ProtoTrack.gg",
+        "data_revision": api.get("data_revision") or "",
     }
+    output = {"meta": meta, "vendors": vendors}
     OUTPUT_FILE.write_text(json.dumps(output, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     counts = {}
     for vendor in vendors:
         for section in vendor["sections"]:
             counts[section["key"]] = counts.get(section["key"], 0) + len(section["cards"])
-    print(f"wrote {OUTPUT_FILE} week={week} vendors={len(vendors)} offers={sum(counts.values())} sections={counts}")
+    print(
+        f"wrote {OUTPUT_FILE} week={week} 北京时间={meta['week_start']}~{meta['week_end']} "
+        f"updated_at_beijing={meta['updated_at_beijing']} vendors={len(vendors)} offers={sum(counts.values())} sections={counts}"
+    )
     return 0
 
 

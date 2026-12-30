@@ -1,8 +1,13 @@
 {
   "meta": {
     "week": "2026-12-29",
-    "source": "ProtoTrack.gg",
+    "week_start": "2026-12-29 16:00",
+    "week_end": "2027-01-05 16:00",
+    "week_start_ts": 1798531200,
+    "week_end_ts": 1799136000,
     "updated_at": "2026-12-29 08:54:22",
+    "updated_at_beijing": "2026-12-29 16:54:22",
+    "source": "ProtoTrack.gg",
     "data_revision": "d0a1f5b42ffda58bd49992538aa1d51fafc51b766eed8a4a78845931b3c1af92"
   },
   "vendors": [

@@ -2,12 +2,9 @@ name: Scrape Weekly Vendor Reset
 
 on:
   schedule:
-    # 每周二 09:30 / 10:30 / 11:30 UTC，覆盖数据发布后的时段
-    - cron: '30 9 * * 2'
-    - cron: '30 10 * * 2'
-    - cron: '30 11 * * 2'
-    # 每日 12:30 UTC 兜底，处理发布延迟或临时失败
-    - cron: '30 12 * * *'
+    # 每 30 分钟运行一次；weekly.py 会判断当前周是否过期：
+    # 未过期直接跳过，过期后每次运行都尝试刷新，直到获取到新周数据。
+    - cron: '*/30 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -31,6 +28,8 @@ jobs:
           python-version: '3.12'
 
       - name: Fetch and translate weekly vendors
+        env:
+          FORCE_REFRESH: "${{ github.event_name == 'workflow_dispatch' && '1' || '0' }}"
         run: python weekly.py
 
       - name: Commit and push if changed
