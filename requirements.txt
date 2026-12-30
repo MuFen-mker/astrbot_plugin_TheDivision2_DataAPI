@@ -1,2 +1,1 @@
-requests
-beautifulsoup4
+# weekly.py 仅使用 Python 标准库，无需安装第三方依赖。

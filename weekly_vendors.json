@@ -1,0 +1,5459 @@
+{
+  "meta": {
+    "week": "2026-12-29",
+    "source": "ProtoTrack.gg",
+    "updated_at": "2026-12-29 08:54:22",
+    "data_revision": "d0a1f5b42ffda58bd49992538aa1d51fafc51b766eed8a4a78845931b3c1af92"
+  },
+  "vendors": [
+    {
+      "id": "white-house",
+      "name": "白宫",
+      "name_en": "White House",
+      "region": "华盛顿特区",
+      "banner": "白宫",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#f18600",
+              "title": "凯撒护胸",
+              "subtitle": "女皇国际",
+              "type_label": "胸甲",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%A5%B3%E7%9A%87%E5%9B%BD%E9%99%85.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%B8%E7%94%B2.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能分阶",
+                  "value_text": "1",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": true
+                },
+                {
+                  "label": "状态效果",
+                  "value_text": "8.6%",
+                  "percent": 86.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                },
+                {
+                  "label": "武器控制力",
+                  "value_text": "6%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "完美熟练",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/熟练.png"
+              },
+              "badges": [
+                "具名"
+              ],
+              "price_text": "15,541",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "霸主军备公司",
+              "subtitle": "品牌组",
+              "type_label": "背包",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9C%B8%E4%B8%BB%E5%86%9B%E5%A4%87%E5%85%AC%E5%8F%B8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%8C%E5%8C%85.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "11.1%",
+                  "percent": 74.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "危害防护",
+                  "value_text": "7.5%",
+                  "percent": 75.0,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "状态效果",
+                  "value_text": "8.6%",
+                  "percent": 86.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "守护者",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/守护者.png"
+              },
+              "badges": [],
+              "price_text": "6,773",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "芬里斯集团公司",
+              "subtitle": "品牌组",
+              "type_label": "胸甲",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%8A%AC%E9%87%8C%E6%96%AF%E9%9B%86%E5%9B%A2%E5%85%AC%E5%8F%B8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%B8%E7%94%B2.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "11.6%",
+                  "percent": 77.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "武器控制力",
+                  "value_text": "6%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "技能加速",
+                  "value_text": "9.4%",
+                  "percent": 78.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "猎头者",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/猎头者.png"
+              },
+              "badges": [],
+              "price_text": "6,210",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "加强版 AUG A3P",
+              "subtitle": "冲锋枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%86%B2%E9%94%8B%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 58,662",
+                "RPM: 725"
+              ],
+              "stats": [
+                {
+                  "label": "冲锋枪伤害",
+                  "value_text": "9.7%",
+                  "percent": 64.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "13%",
+                  "percent": 61.9,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "9%",
+                  "percent": 90.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "长存",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/长存.png"
+              },
+              "badges": [],
+              "price_text": "8,472",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "七号卡宾枪",
+              "subtitle": "突击步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%AA%81%E5%87%BB%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 49,790",
+                "RPM: 790"
+              ],
+              "stats": [
+                {
+                  "label": "突击步枪伤害",
+                  "value_text": "11.3%",
+                  "percent": 75.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "12.5%",
+                  "percent": 59.5,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "对离开掩体目标的伤害",
+                  "value_text": "7%",
+                  "percent": 70.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "长存",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/长存.png"
+              },
+              "badges": [],
+              "price_text": "8,467",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "X-45",
+              "subtitle": "手枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 88,321",
+                "RPM: 400"
+              ],
+              "stats": [
+                {
+                  "label": "手枪伤害",
+                  "value_text": "13.7%",
+                  "percent": 91.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "有效射程",
+                  "value_text": "15.5%",
+                  "percent": 64.6,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "短兵相接",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/短兵相接.png"
+              },
+              "badges": [],
+              "price_text": "5,654",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#770000",
+              "title": "攻击系统：灵巧",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%94%BB%E5%87%BB%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "爆头伤害",
+                  "value_text": "7.5%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,523",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "无人机 · 持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%97%A0%E4%BA%BA%E6%9C%BA.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "持续时间",
+                  "value_text": "6.2%",
+                  "percent": 82.7,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,516",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "机枪塔 · 持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9C%BA%E6%9E%AA%E5%A1%94.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "持续时间",
+                  "value_text": "6.1%",
+                  "percent": 81.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,524",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "粘弹 · 持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%B2%98%E5%BC%B9.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "持续时间",
+                  "value_text": "6.3%",
+                  "percent": null,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,518",
+              "price_currency": "信用点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "countdown",
+      "name": "倒计时行动",
+      "name_en": "Countdown",
+      "region": "华盛顿特区",
+      "banner": "倒计时行动",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "承包商手套",
+              "subtitle": "彼得罗夫防御集团",
+              "type_label": "手套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%BD%BC%E5%BE%97%E7%BD%97%E5%A4%AB%E9%98%B2%E5%BE%A1%E9%9B%86%E5%9B%A2.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "11.8%",
+                  "percent": 78.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "4.9%",
+                  "percent": 81.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "对装甲的伤害",
+                  "value_text": "+8%",
+                  "percent": null,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [
+                "具名"
+              ],
+              "price_text": "75",
+              "price_currency": "倒计时征用点"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "钻头",
+              "subtitle": "突击步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%AA%81%E5%87%BB%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 49,790",
+                "RPM: 790"
+              ],
+              "stats": [
+                {
+                  "label": "突击步枪伤害",
+                  "value_text": "10.8%",
+                  "percent": 72.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "15%",
+                  "percent": 71.4,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "9%",
+                  "percent": 94.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "完美精准攻击",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/完美精准攻击.png"
+              },
+              "badges": [
+                "具名"
+              ],
+              "price_text": "75",
+              "price_currency": "倒计时征用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "Ekim 长棍",
+              "subtitle": "射手步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%B0%84%E6%89%8B%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 441,570",
+                "RPM: 55"
+              ],
+              "stats": [
+                {
+                  "label": "射手步枪伤害",
+                  "value_text": "12.9%",
+                  "percent": 86.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "97%",
+                  "percent": 87.4,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "7.5%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "完美游骑兵",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/完美游骑兵.png"
+              },
+              "badges": [
+                "具名"
+              ],
+              "price_text": "75",
+              "price_currency": "倒计时征用点"
+            }
+          ]
+        },
+        {
+          "key": "supply",
+          "title": "补给与示意图",
+          "cards": [
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "具名缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "112",
+              "price_currency": "倒计时征用点"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "优化缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "145",
+              "price_currency": "倒计时征用点"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "落矛缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "145",
+              "price_currency": "倒计时征用点"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "奇特缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "224",
+              "price_currency": "倒计时征用点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "clan",
+      "name": "战队",
+      "name_en": "Clan",
+      "region": "华盛顿特区",
+      "banner": "战队",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "先锋部队",
+              "subtitle": "装备组",
+              "type_label": "手套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%85%88%E9%94%8B%E9%83%A8%E9%98%9F.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "11.9%",
+                  "percent": 79.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "8%",
+                  "percent": 80.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [
+                "装备组"
+              ],
+              "price_text": "5,663",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "专注连队",
+              "subtitle": "装备组",
+              "type_label": "背包",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E4%B8%93%E6%B3%A8%E8%BF%9E%E9%98%9F.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%8C%E5%8C%85.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "11.6%",
+                  "percent": 77.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "危害防护",
+                  "value_text": "8.7%",
+                  "percent": 87.0,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "我为人人",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/我为人人.png"
+              },
+              "badges": [
+                "装备组"
+              ],
+              "price_text": "6,792",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "大师",
+              "subtitle": "装备组",
+              "type_label": "护膝",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%A4%A7%E5%B8%88.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%8A%A4%E8%86%9D.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "12.5%",
+                  "percent": 83.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "9.8%",
+                  "percent": 81.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [
+                "装备组"
+              ],
+              "price_text": "5,091",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "阿尔拉蒂企业",
+              "subtitle": "品牌组",
+              "type_label": "背包",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%98%BF%E5%B0%94%E6%8B%89%E8%92%82%E4%BC%81%E4%B8%9A.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%8C%E5%8C%85.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "15%",
+                  "percent": 100.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "武器控制力",
+                  "value_text": "4%",
+                  "percent": 50.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "装甲回复",
+                  "value_text": "4258/s",
+                  "percent": 86.5,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "投机取巧",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/投机取巧.png"
+              },
+              "badges": [],
+              "price_text": "6,788",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "天命防御公司",
+              "subtitle": "品牌组",
+              "type_label": "胸甲",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%A4%A9%E5%91%BD%E9%98%B2%E5%BE%A1%E5%85%AC%E5%8F%B8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%B8%E7%94%B2.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "12.3%",
+                  "percent": 82.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "5%",
+                  "percent": 83.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "技能伤害",
+                  "value_text": "8.3%",
+                  "percent": 83.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "火爆快递",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/火爆快递.png"
+              },
+              "badges": [],
+              "price_text": "6,234",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#289eff",
+              "title": "哈布斯堡禁卫",
+              "subtitle": "品牌组",
+              "type_label": "护膝",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%93%88%E5%B8%83%E6%96%AF%E5%A0%A1%E7%A6%81%E5%8D%AB.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%8A%A4%E8%86%9D.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "装甲",
+                  "value_text": "134,764",
+                  "percent": 79.3,
+                  "color": "#289eff",
+                  "is_core": true
+                },
+                {
+                  "label": "装甲回复",
+                  "value_text": "4182/s",
+                  "percent": 84.9,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "7.3%",
+                  "percent": 73.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,093",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "突击队",
+              "subtitle": "射手步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%B0%84%E6%89%8B%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 156,662",
+                "RPM: 260"
+              ],
+              "stats": [
+                {
+                  "label": "射手步枪伤害",
+                  "value_text": "11.4%",
+                  "percent": 76.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "98%",
+                  "percent": 88.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "9%",
+                  "percent": 90.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "完美赤裸",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/赤身裸体.png"
+              },
+              "badges": [
+                "具名"
+              ],
+              "price_text": "15,584",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "Resolute MK47",
+              "subtitle": "步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 124,901",
+                "RPM: 300"
+              ],
+              "stats": [
+                {
+                  "label": "步枪伤害",
+                  "value_text": "14%",
+                  "percent": 93.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "26%",
+                  "percent": 76.5,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "对离开掩体目标的伤害",
+                  "value_text": "8%",
+                  "percent": 80.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "制动",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/制动.png"
+              },
+              "badges": [],
+              "price_text": "8,499",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "ACR-E",
+              "subtitle": "突击步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%AA%81%E5%87%BB%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 58,896",
+                "RPM: 650"
+              ],
+              "stats": [
+                {
+                  "label": "突击步枪伤害",
+                  "value_text": "15%",
+                  "percent": 100.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "18.5%",
+                  "percent": 88.1,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "射速",
+                  "value_text": "2.2%",
+                  "percent": 44.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "面包篮",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/面包篮.png"
+              },
+              "badges": [],
+              "price_text": "8,484",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "巨星",
+              "subtitle": "轻机枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%BD%BB%E6%9C%BA%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 54,322",
+                "RPM: 800"
+              ],
+              "stats": [
+                {
+                  "label": "轻机枪伤害",
+                  "value_text": "11.5%",
+                  "percent": 76.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对离开掩体目标的伤害",
+                  "value_text": "9%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "准确度",
+                  "value_text": "8.8%",
+                  "percent": 73.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "完美雷霆一击",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/完美雷霆一击.png"
+              },
+              "badges": [
+                "具名"
+              ],
+              "price_text": "15,557",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "经典 RPK-74",
+              "subtitle": "轻机枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%BD%BB%E6%9C%BA%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 71,538",
+                "RPM: 600"
+              ],
+              "stats": [
+                {
+                  "label": "轻机枪伤害",
+                  "value_text": "10.8%",
+                  "percent": 72.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对离开掩体目标的伤害",
+                  "value_text": "12%",
+                  "percent": 100.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "有效射程",
+                  "value_text": "18.5%",
+                  "percent": 77.1,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "精准攻击",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/精准攻击.png"
+              },
+              "badges": [],
+              "price_text": "8,499",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#ab5f00",
+              "title": "性能协定：强度",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%80%A7%E8%83%BD%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "修复技能",
+                  "value_text": "16.8%",
+                  "percent": 84.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,526",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "脉冲 · 生命值",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%84%89%E5%86%B2.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "生命值",
+                  "value_text": "15.3%",
+                  "percent": 82.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,526",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "机枪塔 · 伤害",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9C%BA%E6%9E%AA%E5%A1%94.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "伤害",
+                  "value_text": "4.4%",
+                  "percent": 88.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,529",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "化学物质发射器 · 诱捕持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E5%8F%91%E5%B0%84%E5%99%A8.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "诱捕持续时间",
+                  "value_text": "8.4%",
+                  "percent": 84.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,532",
+              "price_currency": "信用点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "theater",
+      "name": "戏院",
+      "name_en": "Theater",
+      "region": "华盛顿特区",
+      "banner": "戏院",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "阿尔拉蒂企业",
+              "subtitle": "品牌组",
+              "type_label": "手套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%98%BF%E5%B0%94%E6%8B%89%E8%92%82%E4%BC%81%E4%B8%9A.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "11%",
+                  "percent": 73.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "危害防护",
+                  "value_text": "8.8%",
+                  "percent": 88.0,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "4.6%",
+                  "percent": 76.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,656",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#f18600",
+              "title": "飞龙纺织",
+              "subtitle": "品牌组",
+              "type_label": "护膝",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%A3%9E%E9%BE%99%E7%BA%BA%E7%BB%87.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%8A%A4%E8%86%9D.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能分阶",
+                  "value_text": "1",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": true
+                },
+                {
+                  "label": "修复技能",
+                  "value_text": "12.2%",
+                  "percent": 61.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                },
+                {
+                  "label": "装甲回复",
+                  "value_text": "4925/s",
+                  "percent": 100.0,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,085",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "电流尖峰",
+              "subtitle": "步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "步枪伤害",
+                  "value_text": "10.6%",
+                  "percent": 70.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "24%",
+                  "percent": 70.6,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "弹匣容量",
+                  "value_text": "9%",
+                  "percent": 72.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "完美科技恐惧症",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/完美科技恐惧症.png"
+              },
+              "badges": [
+                "具名"
+              ],
+              "price_text": "15,534",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "Super 90",
+              "subtitle": "霰弹枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9C%B0%E5%BC%B9%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 389,936",
+                "RPM: 160"
+              ],
+              "stats": [
+                {
+                  "label": "霰弹枪伤害",
+                  "value_text": "12.3%",
+                  "percent": 82.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对装甲的伤害",
+                  "value_text": "6%",
+                  "percent": 50.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "8%",
+                  "percent": 80.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "集中击破",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/集中击破.png"
+              },
+              "badges": [],
+              "price_text": "8,471",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "经典M1A",
+              "subtitle": "步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 231,346",
+                "RPM: 180"
+              ],
+              "stats": [
+                {
+                  "label": "步枪伤害",
+                  "value_text": "10%",
+                  "percent": 66.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "26%",
+                  "percent": 76.5,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "7%",
+                  "percent": 73.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "短兵相接",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/短兵相接.png"
+              },
+              "badges": [],
+              "price_text": "8,475",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#003f73",
+              "title": "防御系统：修复",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%98%B2%E5%BE%A1%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "混乱抗性",
+                  "value_text": "8.6%",
+                  "percent": 86.0,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,523",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "追踪地雷 · 致盲持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%BF%BD%E8%B8%AA%E5%9C%B0%E9%9B%B7.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "致盲持续时间",
+                  "value_text": "8.3%",
+                  "percent": null,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,517",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "护盾 · 伤害加成",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%8A%A4%E7%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "伤害加成",
+                  "value_text": "4.1%",
+                  "percent": 82.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,516",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "萤火虫 · 速度",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%90%A4%E7%81%AB%E8%99%AB.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "速度",
+                  "value_text": "8.3%",
+                  "percent": 83.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,524",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "诱饵 · 生命值",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%AF%B1%E9%A5%B5.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "生命值",
+                  "value_text": "6%",
+                  "percent": 80.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,523",
+              "price_currency": "信用点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "campus",
+      "name": "校区",
+      "name_en": "Campus",
+      "region": "华盛顿特区",
+      "banner": "校区",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "天命防御公司",
+              "subtitle": "品牌组",
+              "type_label": "面罩",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%A4%A9%E5%91%BD%E9%98%B2%E5%BE%A1%E5%85%AC%E5%8F%B8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9D%A2%E7%BD%A9.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "11.1%",
+                  "percent": 74.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "10%",
+                  "percent": 100.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "状态效果",
+                  "value_text": "6.8%",
+                  "percent": 68.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,085",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "战队合金",
+              "subtitle": "品牌组",
+              "type_label": "枪套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%88%98%E9%98%9F%E5%90%88%E9%87%91.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9E%AA%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "8.3%",
+                  "percent": 55.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "装甲回复",
+                  "value_text": "3315/s",
+                  "percent": 67.3,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "12%",
+                  "percent": 100.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,648",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "手术刀",
+              "subtitle": "射手步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%B0%84%E6%89%8B%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 403,810",
+                "RPM: 70"
+              ],
+              "stats": [
+                {
+                  "label": "射手步枪伤害",
+                  "value_text": "10.5%",
+                  "percent": 70.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "88%",
+                  "percent": 79.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "7%",
+                  "percent": 73.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "完美未来",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/未来完成式.png"
+              },
+              "badges": [
+                "具名"
+              ],
+              "price_text": "15,527",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "定制 M44",
+              "subtitle": "射手步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%B0%84%E6%89%8B%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 417,692",
+                "RPM: 55"
+              ],
+              "stats": [
+                {
+                  "label": "射手步枪伤害",
+                  "value_text": "11.1%",
+                  "percent": 74.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "88%",
+                  "percent": 79.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "8%",
+                  "percent": 80.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "杀手",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/杀手.png"
+              },
+              "badges": [],
+              "price_text": "8,481",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "MG5",
+              "subtitle": "轻机枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%BD%BB%E6%9C%BA%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 54,322",
+                "RPM: 800"
+              ],
+              "stats": [
+                {
+                  "label": "轻机枪伤害",
+                  "value_text": "15%",
+                  "percent": 100.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对离开掩体目标的伤害",
+                  "value_text": "4%",
+                  "percent": 33.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "8%",
+                  "percent": 80.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "流线",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/流线.png"
+              },
+              "badges": [],
+              "price_text": "8,476",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#ab5f00",
+              "title": "性能协定：强度",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%80%A7%E8%83%BD%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能持续时间",
+                  "value_text": "8.5%",
+                  "percent": 85.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,521",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "化学物质发射器 · 弹药",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E5%8F%91%E5%B0%84%E5%99%A8.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "弹药",
+                  "value_text": "+1",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,516",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "蜂窝 · 针刺充能",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%9C%82%E7%AA%9D.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "针刺充能",
+                  "value_text": "+4",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,518",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "脉冲 · 锥形范围",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%84%89%E5%86%B2.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "锥形范围",
+                  "value_text": "6.5%",
+                  "percent": 86.7,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,524",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "陷阱 · 持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%99%B7%E9%98%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "持续时间",
+                  "value_text": "4.1%",
+                  "percent": null,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,516",
+              "price_currency": "信用点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "castle",
+      "name": "城堡",
+      "name_en": "Castle",
+      "region": "华盛顿特区",
+      "banner": "城堡",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "精准无误",
+              "subtitle": "市区前哨",
+              "type_label": "枪套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%B8%82%E5%8C%BA%E5%89%8D%E5%93%A8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9E%AA%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "14.2%",
+                  "percent": 94.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "危害防护",
+                  "value_text": "6.2%",
+                  "percent": 62.0,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "准确度",
+                  "value_text": "+38%",
+                  "percent": null,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [
+                "具名"
+              ],
+              "price_text": "15,547",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "灾祸装备",
+              "subtitle": "品牌组",
+              "type_label": "面罩",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%81%BE%E7%A5%B8%E8%A3%85%E5%A4%87.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9D%A2%E7%BD%A9.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "10.4%",
+                  "percent": 69.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "4.4%",
+                  "percent": 73.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "技能伤害",
+                  "value_text": "7%",
+                  "percent": 70.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,082",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "彼得罗夫防御集团",
+              "subtitle": "品牌组",
+              "type_label": "枪套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%BD%BC%E5%BE%97%E7%BD%97%E5%A4%AB%E9%98%B2%E5%BE%A1%E9%9B%86%E5%9B%A2.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9E%AA%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "11.8%",
+                  "percent": 78.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "危害防护",
+                  "value_text": "7.9%",
+                  "percent": 79.0,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "技能加速",
+                  "value_text": "10.6%",
+                  "percent": 88.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,653",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "SRS A1",
+              "subtitle": "射手步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%B0%84%E6%89%8B%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 409,357",
+                "RPM: 60"
+              ],
+              "stats": [
+                {
+                  "label": "射手步枪伤害",
+                  "value_text": "12%",
+                  "percent": 80.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "87%",
+                  "percent": 78.4,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "弹匣容量",
+                  "value_text": "8.5%",
+                  "percent": 68.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "杀手",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/杀手.png"
+              },
+              "badges": [],
+              "price_text": "8,474",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "经典 M60",
+              "subtitle": "轻机枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%BD%BB%E6%9C%BA%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 67,711",
+                "RPM: 600"
+              ],
+              "stats": [
+                {
+                  "label": "轻机枪伤害",
+                  "value_text": "9.2%",
+                  "percent": 61.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对离开掩体目标的伤害",
+                  "value_text": "10%",
+                  "percent": 83.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "7%",
+                  "percent": 70.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "反复",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/反复.png"
+              },
+              "badges": [],
+              "price_text": "8,472",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#ab5f00",
+              "title": "性能系统：辅助",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%80%A7%E8%83%BD%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "修复技能",
+                  "value_text": "16.4%",
+                  "percent": 82.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,522",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "化学物质发射器 · 诱捕生命值",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E5%8F%91%E5%B0%84%E5%99%A8.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "诱捕生命值",
+                  "value_text": "13%",
+                  "percent": 69.9,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,516",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "蜂窝 · 针刺充能",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%9C%82%E7%AA%9D.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "针刺充能",
+                  "value_text": "+4",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,517",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "脉冲 · 生命值",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%84%89%E5%86%B2.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "生命值",
+                  "value_text": "14.9%",
+                  "percent": 80.1,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,523",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "陷阱 · 云团半径",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%99%B7%E9%98%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "云团半径",
+                  "value_text": "5.8%",
+                  "percent": null,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,517",
+              "price_currency": "信用点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dz-east",
+      "name": "东暗区",
+      "name_en": "Dark Zone East",
+      "region": "暗区",
+      "banner": "东暗区",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#289eff",
+              "title": "空心人",
+              "subtitle": "耶尔装甲",
+              "type_label": "面罩",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%80%B6%E5%B0%94%E8%A3%85%E7%94%B2.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9D%A2%E7%BD%A9.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "装甲",
+                  "value_text": "117,278",
+                  "percent": 69.0,
+                  "color": "#289eff",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "7%",
+                  "percent": 70.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "+14%",
+                  "percent": null,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [
+                "具名"
+              ],
+              "price_text": "90",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "核心力量",
+              "subtitle": "装备组",
+              "type_label": "面罩",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%A0%B8%E5%BF%83%E5%8A%9B%E9%87%8F.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9D%A2%E7%BD%A9.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "10.5%",
+                  "percent": 70.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "7.1%",
+                  "percent": 71.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [
+                "装备组"
+              ],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "gear",
+              "accent": "#289eff",
+              "title": "骑士",
+              "subtitle": "装备组",
+              "type_label": "枪套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%AA%91%E5%A3%AB.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9E%AA%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "装甲",
+                  "value_text": "119,475",
+                  "percent": 70.3,
+                  "color": "#289eff",
+                  "is_core": true
+                },
+                {
+                  "label": "爆炸抗性",
+                  "value_text": "7%",
+                  "percent": 70.0,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [
+                "装备组"
+              ],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "道格拉斯与哈定企业",
+              "subtitle": "品牌组",
+              "type_label": "面罩",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%81%93%E6%A0%BC%E6%8B%89%E6%96%AF%E4%B8%8E%E5%93%88%E5%AE%9A%E4%BC%81%E4%B8%9A.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9D%A2%E7%BD%A9.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "7.9%",
+                  "percent": 52.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "武器控制力",
+                  "value_text": "6%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "技能伤害",
+                  "value_text": "9.5%",
+                  "percent": 95.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "gear",
+              "accent": "#289eff",
+              "title": "贝哲陶夫",
+              "subtitle": "品牌组",
+              "type_label": "枪套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%B4%9D%E5%93%B2%E9%99%B6%E5%A4%AB.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9E%AA%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "装甲",
+                  "value_text": "119,292",
+                  "percent": 70.2,
+                  "color": "#289eff",
+                  "is_core": true
+                },
+                {
+                  "label": "爆炸抗性",
+                  "value_text": "7.4%",
+                  "percent": 74.0,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "修复技能",
+                  "value_text": "16%",
+                  "percent": 80.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "Model 700",
+              "subtitle": "射手步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%B0%84%E6%89%8B%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 441,570",
+                "RPM: 55"
+              ],
+              "stats": [
+                {
+                  "label": "射手步枪伤害",
+                  "value_text": "12.8%",
+                  "percent": 85.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "79%",
+                  "percent": 71.2,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "射速",
+                  "value_text": "4.3%",
+                  "percent": 86.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "面包篮",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/面包篮.png"
+              },
+              "badges": [],
+              "price_text": "70",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "经典 RPK-74",
+              "subtitle": "轻机枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%BD%BB%E6%9C%BA%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 71,538",
+                "RPM: 600"
+              ],
+              "stats": [
+                {
+                  "label": "轻机枪伤害",
+                  "value_text": "11%",
+                  "percent": 73.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对离开掩体目标的伤害",
+                  "value_text": "9%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "弹匣容量",
+                  "value_text": "9%",
+                  "percent": 72.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "面包篮",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/面包篮.png"
+              },
+              "badges": [],
+              "price_text": "70",
+              "price_currency": "暗区资源"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#ab5f00",
+              "title": "性能系统：电子",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%80%A7%E8%83%BD%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能加速",
+                  "value_text": "10%",
+                  "percent": 83.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "化学物质发射器 · 半径",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E5%8F%91%E5%B0%84%E5%99%A8.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "半径",
+                  "value_text": "5.9%",
+                  "percent": 78.7,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "蜂窝 · 吸血充能",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%9C%82%E7%AA%9D.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "吸血充能",
+                  "value_text": "+4",
+                  "percent": null,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "脉冲 · 锥形范围",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%84%89%E5%86%B2.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "锥形范围",
+                  "value_text": "6.3%",
+                  "percent": 84.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "陷阱 · 持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%99%B7%E9%98%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "持续时间",
+                  "value_text": "6%",
+                  "percent": null,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            }
+          ]
+        },
+        {
+          "key": "supply",
+          "title": "补给与示意图",
+          "cards": [
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "奇特缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "130",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "校准制作缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "优化缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "射手步枪天赋示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%A4%A9%E8%B5%8B%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "背包天赋示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%A4%A9%E8%B5%8B%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "高级装备示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E8%AF%8D%E6%9D%A1%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "110",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "实验性B组示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E8%AF%8D%E6%9D%A1%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "225",
+              "price_currency": "暗区资源"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dz-west",
+      "name": "西暗区",
+      "name_en": "Dark Zone West",
+      "region": "暗区",
+      "banner": "西暗区",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#f18600",
+              "title": "固线链接",
+              "subtitle": "装备组",
+              "type_label": "手套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%9B%BA%E7%BA%BF%E9%93%BE%E6%8E%A5.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能分阶",
+                  "value_text": "1",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": true
+                },
+                {
+                  "label": "生命值",
+                  "value_text": "15,744",
+                  "percent": 83.1,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [
+                "装备组"
+              ],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "倾斜天平",
+              "subtitle": "装备组",
+              "type_label": "护膝",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%80%BE%E6%96%9C%E5%A4%A9%E5%B9%B3.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%8A%A4%E8%86%9D.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "10.5%",
+                  "percent": 70.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆炸抗性",
+                  "value_text": "7%",
+                  "percent": 70.0,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [
+                "装备组"
+              ],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "gear",
+              "accent": "#f18600",
+              "title": "村上工业",
+              "subtitle": "品牌组",
+              "type_label": "手套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9D%91%E4%B8%8A%E5%B7%A5%E4%B8%9A.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能分阶",
+                  "value_text": "1",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": true
+                },
+                {
+                  "label": "状态效果",
+                  "value_text": "8.1%",
+                  "percent": 81.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                },
+                {
+                  "label": "修复技能",
+                  "value_text": "16.1%",
+                  "percent": 80.5,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "gear",
+              "accent": "#289eff",
+              "title": "贝尔斯通军火",
+              "subtitle": "品牌组",
+              "type_label": "护膝",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%B4%9D%E5%B0%94%E6%96%AF%E9%80%9A%E5%86%9B%E7%81%AB.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%8A%A4%E8%86%9D.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "装甲",
+                  "value_text": "105,110",
+                  "percent": 61.8,
+                  "color": "#289eff",
+                  "is_core": true
+                },
+                {
+                  "label": "技能加速",
+                  "value_text": "9.5%",
+                  "percent": 79.2,
+                  "color": "#f6ff42",
+                  "is_core": false
+                },
+                {
+                  "label": "状态效果",
+                  "value_text": "9%",
+                  "percent": 90.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "后备猎枪",
+              "subtitle": "霰弹枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9C%B0%E5%BC%B9%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 635,712",
+                "RPM: 200"
+              ],
+              "stats": [
+                {
+                  "label": "霰弹枪伤害",
+                  "value_text": "17%",
+                  "percent": 100.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对装甲的伤害",
+                  "value_text": "9%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "切换速度",
+                  "value_text": "12.4%",
+                  "percent": 82.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "改革",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/改革.png"
+              },
+              "badges": [
+                "具名"
+              ],
+              "price_text": "90",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "ACS-12",
+              "subtitle": "霰弹枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9C%B0%E5%BC%B9%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 180,748",
+                "RPM: 300"
+              ],
+              "stats": [
+                {
+                  "label": "霰弹枪伤害",
+                  "value_text": "10.2%",
+                  "percent": 68.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对装甲的伤害",
+                  "value_text": "8%",
+                  "percent": 66.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "准确度",
+                  "value_text": "8.5%",
+                  "percent": 70.8,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "软肋",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/软肋.png"
+              },
+              "badges": [],
+              "price_text": "70",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "1886",
+              "subtitle": "步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 386,988",
+                "RPM: 100"
+              ],
+              "stats": [
+                {
+                  "label": "步枪伤害",
+                  "value_text": "10.4%",
+                  "percent": 69.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "29%",
+                  "percent": 85.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "对装甲的伤害",
+                  "value_text": "5%",
+                  "percent": 83.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "杀手",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/杀手.png"
+              },
+              "badges": [],
+              "price_text": "70",
+              "price_currency": "暗区资源"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#003f73",
+              "title": "防御协定：韧性",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%98%B2%E5%BE%A1%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "受到修复",
+                  "value_text": "17%",
+                  "percent": 85.0,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "追踪地雷 · 伤害",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%BF%BD%E8%B8%AA%E5%9C%B0%E9%9B%B7.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "伤害",
+                  "value_text": "4.2%",
+                  "percent": 84.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "护盾 · 主动恢复",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%8A%A4%E7%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "主动恢复",
+                  "value_text": "4.2%",
+                  "percent": 84.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "萤火虫 · 伤害",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%90%A4%E7%81%AB%E8%99%AB.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "伤害",
+                  "value_text": "5.8%",
+                  "percent": 77.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "诱饵 · 生命值",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%AF%B1%E9%A5%B5.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "生命值",
+                  "value_text": "5.5%",
+                  "percent": 73.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            }
+          ]
+        },
+        {
+          "key": "supply",
+          "title": "补给与示意图",
+          "cards": [
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "奇特缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "130",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "暗区奇特组件缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "120",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "重建缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "180",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "轻机枪天赋示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%A4%A9%E8%B5%8B%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "背包天赋示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%A4%A9%E8%B5%8B%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "高级装备示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E8%AF%8D%E6%9D%A1%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "110",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "实验性B组示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E8%AF%8D%E6%9D%A1%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "225",
+              "price_currency": "暗区资源"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dz-south",
+      "name": "南暗区",
+      "name_en": "Dark Zone South",
+      "region": "暗区",
+      "banner": "南暗区",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "破碎点",
+              "subtitle": "装备组",
+              "type_label": "背包",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%A0%B4%E7%A2%8E%E7%82%B9.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%8C%E5%8C%85.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "11.2%",
+                  "percent": 74.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "武器控制力",
+                  "value_text": "6%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "荣誉点",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/最后抉择.png"
+              },
+              "badges": [
+                "装备组"
+              ],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "gear",
+              "accent": "#f18600",
+              "title": "日蚀协定",
+              "subtitle": "装备组",
+              "type_label": "胸甲",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%97%A5%E8%9A%80%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%B8%E7%94%B2.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能分阶",
+                  "value_text": "1",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": true
+                },
+                {
+                  "label": "状态效果",
+                  "value_text": "8.2%",
+                  "percent": 82.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "大幅扩散",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/大幅扩散.png"
+              },
+              "badges": [
+                "装备组"
+              ],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "彼得罗夫防御集团",
+              "subtitle": "品牌组",
+              "type_label": "背包",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%BD%BC%E5%BE%97%E7%BD%97%E5%A4%AB%E9%98%B2%E5%BE%A1%E9%9B%86%E5%9B%A2.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%8C%E5%8C%85.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "12.8%",
+                  "percent": 85.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "生命值",
+                  "value_text": "14,265",
+                  "percent": 75.3,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "3.9%",
+                  "percent": 65.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "技术支援",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/技术支援.png"
+              },
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "gear",
+              "accent": "#289eff",
+              "title": "耶尔装甲",
+              "subtitle": "品牌组",
+              "type_label": "胸甲",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%80%B6%E5%B0%94%E8%A3%85%E7%94%B2.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%B8%E7%94%B2.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "装甲",
+                  "value_text": "94,762",
+                  "percent": 55.7,
+                  "color": "#289eff",
+                  "is_core": true
+                },
+                {
+                  "label": "危害防护",
+                  "value_text": "10%",
+                  "percent": 100.0,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "技能伤害",
+                  "value_text": "5.7%",
+                  "percent": 57.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "猎头者",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/猎头者.png"
+              },
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "隐形之手",
+              "subtitle": "突击步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%AA%81%E5%87%BB%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 57,218",
+                "RPM: 680"
+              ],
+              "stats": [
+                {
+                  "label": "突击步枪伤害",
+                  "value_text": "10.5%",
+                  "percent": 70.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "14.5%",
+                  "percent": 69.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "稳定度",
+                  "value_text": "9.6%",
+                  "percent": 80.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "完美快板",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/完美快板.png"
+              },
+              "badges": [
+                "具名"
+              ],
+              "price_text": "90",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "黑市 T821",
+              "subtitle": "冲锋枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%86%B2%E9%94%8B%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 76,916",
+                "RPM: 550"
+              ],
+              "stats": [
+                {
+                  "label": "冲锋枪伤害",
+                  "value_text": "15%",
+                  "percent": 100.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "11.5%",
+                  "percent": 54.8,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "8%",
+                  "percent": 80.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "科技恐惧症",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/科技恐惧症.png"
+              },
+              "badges": [],
+              "price_text": "70",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "ACR-E",
+              "subtitle": "突击步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%AA%81%E5%87%BB%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 58,896",
+                "RPM: 650"
+              ],
+              "stats": [
+                {
+                  "label": "突击步枪伤害",
+                  "value_text": "11%",
+                  "percent": 73.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "15%",
+                  "percent": 71.4,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "6.5%",
+                  "percent": 68.4,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "杀手",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/杀手.png"
+              },
+              "badges": [],
+              "price_text": "70",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "X-45",
+              "subtitle": "手枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 88,321",
+                "RPM: 400"
+              ],
+              "stats": [
+                {
+                  "label": "手枪伤害",
+                  "value_text": "10.6%",
+                  "percent": 70.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "9%",
+                  "percent": 90.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "面包篮",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/面包篮.png"
+              },
+              "badges": [],
+              "price_text": "70",
+              "price_currency": "暗区资源"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#770000",
+              "title": "攻击协定：暴击",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%94%BB%E5%87%BB%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "暴击伤害",
+                  "value_text": "10%",
+                  "percent": 83.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "无人机 · 伤害减免",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%97%A0%E4%BA%BA%E6%9C%BA.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "伤害减免",
+                  "value_text": "5%",
+                  "percent": 83.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "机枪塔 · 持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9C%BA%E6%9E%AA%E5%A1%94.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "持续时间",
+                  "value_text": "5.7%",
+                  "percent": 76.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "粘弹 · 持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%B2%98%E5%BC%B9.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "持续时间",
+                  "value_text": "6.3%",
+                  "percent": null,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "40",
+              "price_currency": "暗区资源"
+            }
+          ]
+        },
+        {
+          "key": "supply",
+          "title": "补给与示意图",
+          "cards": [
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "奇特缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "130",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "暗区原型核心缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "125",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "暗区原型随机缓存箱",
+              "subtitle": "缓存箱",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%8E%9F%E5%9E%8B%E7%BC%93%E5%AD%98%E7%AE%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "260",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "霰弹枪天赋示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%A4%A9%E8%B5%8B%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "胸甲天赋示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E5%A4%A9%E8%B5%8B%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "60",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "高级装备示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E8%AF%8D%E6%9D%A1%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "110",
+              "price_currency": "暗区资源"
+            },
+            {
+              "kind": "supply",
+              "accent": "#6b7280",
+              "title": "实验性A组示意图",
+              "subtitle": "示意图",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/other/%E8%AF%8D%E6%9D%A1%E7%A4%BA%E6%84%8F%E5%9B%BE.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "225",
+              "price_currency": "暗区资源"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "haven",
+      "name": "避风港",
+      "name_en": "Haven",
+      "region": "纽约",
+      "banner": "避风港",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#289eff",
+              "title": "火绳枪军火公司",
+              "subtitle": "品牌组",
+              "type_label": "背包",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%81%AB%E7%BB%B3%E6%9E%AA%E5%86%9B%E7%81%AB%E5%85%AC%E5%8F%B8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%8C%E5%8C%85.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "装甲",
+                  "value_text": "112,812",
+                  "percent": 66.4,
+                  "color": "#289eff",
+                  "is_core": true
+                },
+                {
+                  "label": "武器控制力",
+                  "value_text": "7%",
+                  "percent": 87.5,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "状态效果",
+                  "value_text": "8.1%",
+                  "percent": 81.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "同伴",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/同伴.png"
+              },
+              "badges": [],
+              "price_text": "6,783",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#289eff",
+              "title": "戈兰装备有限公司",
+              "subtitle": "品牌组",
+              "type_label": "护膝",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%88%88%E5%85%B0%E8%A3%85%E5%A4%87%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%8A%A4%E8%86%9D.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "装甲",
+                  "value_text": "78,982",
+                  "percent": 46.5,
+                  "color": "#289eff",
+                  "is_core": true
+                },
+                {
+                  "label": "装甲回复",
+                  "value_text": "4321/s",
+                  "percent": 87.7,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "修复技能",
+                  "value_text": "17.7%",
+                  "percent": 88.5,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,084",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "军团特攻",
+              "subtitle": "品牌组",
+              "type_label": "面罩",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%86%9B%E5%9B%A2%E7%89%B9%E6%94%BB.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9D%A2%E7%BD%A9.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "10.9%",
+                  "percent": 72.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "修复技能",
+                  "value_text": "16.3%",
+                  "percent": 81.5,
+                  "color": "#f6ff42",
+                  "is_core": false
+                },
+                {
+                  "label": "技能加速",
+                  "value_text": "10.4%",
+                  "percent": 86.7,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,088",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "军规AK-M",
+              "subtitle": "突击步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%AA%81%E5%87%BB%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 64,716",
+                "RPM: 600"
+              ],
+              "stats": [
+                {
+                  "label": "突击步枪伤害",
+                  "value_text": "11.1%",
+                  "percent": 74.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "15.5%",
+                  "percent": 73.8,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "对装甲的伤害",
+                  "value_text": "5%",
+                  "percent": 83.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "科技恐惧症",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/科技恐惧症.png"
+              },
+              "badges": [],
+              "price_text": "8,481",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "潜行 SRS",
+              "subtitle": "射手步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%B0%84%E6%89%8B%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 409,357",
+                "RPM: 60"
+              ],
+              "stats": [
+                {
+                  "label": "射手步枪伤害",
+                  "value_text": "10.7%",
+                  "percent": 71.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "91%",
+                  "percent": 82.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "7%",
+                  "percent": 73.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "幸运一击",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/幸运一击.png"
+              },
+              "badges": [],
+              "price_text": "8,474",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "USC.45 ACP",
+              "subtitle": "步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 97,742",
+                "RPM: 420"
+              ],
+              "stats": [
+                {
+                  "label": "步枪伤害",
+                  "value_text": "9.3%",
+                  "percent": 62.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "33%",
+                  "percent": 97.1,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "切换速度",
+                  "value_text": "11.3%",
+                  "percent": 75.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "幸运一击",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/幸运一击.png"
+              },
+              "badges": [],
+              "price_text": "8,480",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "X-45 战术",
+              "subtitle": "手枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 88,321",
+                "RPM: 400"
+              ],
+              "stats": [
+                {
+                  "label": "手枪伤害",
+                  "value_text": "9.5%",
+                  "percent": 63.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对离开掩体目标的伤害",
+                  "value_text": "9%",
+                  "percent": 90.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "软肋",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/软肋.png"
+              },
+              "badges": [],
+              "price_text": "5,653",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#ab5f00",
+              "title": "性能系统：辅助",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%80%A7%E8%83%BD%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "修复技能",
+                  "value_text": "16%",
+                  "percent": 80.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,518",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear-mod",
+              "accent": "#003f73",
+              "title": "防御协定：韧性",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%98%B2%E5%BE%A1%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "受到修复",
+                  "value_text": "17.1%",
+                  "percent": 85.5,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,524",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "追踪地雷 · 致盲持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%BF%BD%E8%B8%AA%E5%9C%B0%E9%9B%B7.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "致盲持续时间",
+                  "value_text": "8.2%",
+                  "percent": null,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,517",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "化学物质发射器 · 治疗量",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E5%8F%91%E5%B0%84%E5%99%A8.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "治疗量",
+                  "value_text": "5.8%",
+                  "percent": 77.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,516",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "诱饵 · 持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%AF%B1%E9%A5%B5.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "持续时间",
+                  "value_text": "6%",
+                  "percent": 80.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,520",
+              "price_currency": "信用点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "benitez",
+      "name": "罗伊·贝尼特斯",
+      "name_en": "Roy Benitez",
+      "region": "纽约",
+      "banner": null,
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#289eff",
+              "title": "火绳枪军火公司",
+              "subtitle": "品牌组",
+              "type_label": "胸甲",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%81%AB%E7%BB%B3%E6%9E%AA%E5%86%9B%E7%81%AB%E5%85%AC%E5%8F%B8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%B8%E7%94%B2.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "装甲",
+                  "value_text": "127,164",
+                  "percent": 74.8,
+                  "color": "#289eff",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "7.6%",
+                  "percent": 76.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "生命值",
+                  "value_text": "15,995",
+                  "percent": 84.5,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "掩体掩护",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/掩体掩护.png"
+              },
+              "badges": [],
+              "price_text": "6,221",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#f18600",
+              "title": "村上工业",
+              "subtitle": "品牌组",
+              "type_label": "手套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9D%91%E4%B8%8A%E5%B7%A5%E4%B8%9A.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能分阶",
+                  "value_text": "1",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": true
+                },
+                {
+                  "label": "技能加速",
+                  "value_text": "10%",
+                  "percent": 83.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                },
+                {
+                  "label": "修复技能",
+                  "value_text": "16.5%",
+                  "percent": 82.5,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,651",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "阿尔拉蒂企业",
+              "subtitle": "品牌组",
+              "type_label": "枪套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%98%BF%E5%B0%94%E6%8B%89%E8%92%82%E4%BC%81%E4%B8%9A.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9E%AA%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "10.7%",
+                  "percent": 71.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "武器控制力",
+                  "value_text": "6%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "爆炸抗性",
+                  "value_text": "7.1%",
+                  "percent": 71.0,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,650",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "汤米",
+              "subtitle": "冲锋枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%86%B2%E9%94%8B%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 50,627",
+                "RPM: 900"
+              ],
+              "stats": [
+                {
+                  "label": "冲锋枪伤害",
+                  "value_text": "11%",
+                  "percent": 73.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "15%",
+                  "percent": 71.4,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "9%",
+                  "percent": 90.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "压力点",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/压力点.png"
+              },
+              "badges": [],
+              "price_text": "8,480",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "潜行 SRS",
+              "subtitle": "射手步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%B0%84%E6%89%8B%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 409,357",
+                "RPM: 60"
+              ],
+              "stats": [
+                {
+                  "label": "射手步枪伤害",
+                  "value_text": "10.2%",
+                  "percent": 68.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "89%",
+                  "percent": 80.2,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "弹匣容量",
+                  "value_text": "8.5%",
+                  "percent": 68.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "压力使然",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/压力使然.png"
+              },
+              "badges": [],
+              "price_text": "8,467",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "战术 Super 90 SBS",
+              "subtitle": "霰弹枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9C%B0%E5%BC%B9%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 389,936",
+                "RPM: 160"
+              ],
+              "stats": [
+                {
+                  "label": "霰弹枪伤害",
+                  "value_text": "9.5%",
+                  "percent": 63.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对装甲的伤害",
+                  "value_text": "10%",
+                  "percent": 83.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "装弹速度",
+                  "value_text": "7.6%",
+                  "percent": 63.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "充满干劲",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/充满干劲.png"
+              },
+              "badges": [],
+              "price_text": "8,470",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "定制 PF45",
+              "subtitle": "手枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 93,962",
+                "RPM: 370"
+              ],
+              "stats": [
+                {
+                  "label": "手枪伤害",
+                  "value_text": "11%",
+                  "percent": 73.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "7%",
+                  "percent": 73.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "游骑兵",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/游骑兵.png"
+              },
+              "badges": [],
+              "price_text": "5,653",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#ab5f00",
+              "title": "性能系统：辅助",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%80%A7%E8%83%BD%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "修复技能",
+                  "value_text": "16.4%",
+                  "percent": 82.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,522",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear-mod",
+              "accent": "#003f73",
+              "title": "防御协定：韧性",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%98%B2%E5%BE%A1%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "出血抗性",
+                  "value_text": "8.6%",
+                  "percent": 86.0,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,524",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "追踪地雷 · 治疗效果",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%BF%BD%E8%B8%AA%E5%9C%B0%E9%9B%B7.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "治疗效果",
+                  "value_text": "5.9%",
+                  "percent": 78.7,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,519",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "化学物质发射器 · 技能加速",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%8C%96%E5%AD%A6%E7%89%A9%E8%B4%A8%E5%8F%91%E5%B0%84%E5%99%A8.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能加速",
+                  "value_text": "6.1%",
+                  "percent": 81.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,524",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "诱饵 · 生命值",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%AF%B1%E9%A5%B5.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "生命值",
+                  "value_text": "6%",
+                  "percent": 80.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,519",
+              "price_currency": "信用点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bridge",
+      "name": "大桥",
+      "name_en": "Bridge",
+      "region": "布鲁克林",
+      "banner": "大桥",
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#289eff",
+              "title": "5.11 Tactical",
+              "subtitle": "品牌组",
+              "type_label": "背包",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/5.11%20Tactical.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%8C%E5%8C%85.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "装甲",
+                  "value_text": "110,505",
+                  "percent": 65.0,
+                  "color": "#289eff",
+                  "is_core": true
+                },
+                {
+                  "label": "武器控制力",
+                  "value_text": "5.5%",
+                  "percent": 68.8,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "技能伤害",
+                  "value_text": "8.4%",
+                  "percent": 84.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "守护者",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/守护者.png"
+              },
+              "badges": [],
+              "price_text": "6,780",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#f18600",
+              "title": "中国光能工业公司",
+              "subtitle": "品牌组",
+              "type_label": "护膝",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E4%B8%AD%E5%9B%BD%E5%85%89%E8%83%BD%E5%B7%A5%E4%B8%9A%E5%85%AC%E5%8F%B8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%8A%A4%E8%86%9D.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能分阶",
+                  "value_text": "1",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": true
+                },
+                {
+                  "label": "修复技能",
+                  "value_text": "16.1%",
+                  "percent": 80.5,
+                  "color": "#f6ff42",
+                  "is_core": false
+                },
+                {
+                  "label": "武器控制力",
+                  "value_text": "6%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,085",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#f18600",
+              "title": "村上工业",
+              "subtitle": "品牌组",
+              "type_label": "枪套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9D%91%E4%B8%8A%E5%B7%A5%E4%B8%9A.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9E%AA%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能分阶",
+                  "value_text": "1",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": true
+                },
+                {
+                  "label": "技能加速",
+                  "value_text": "10%",
+                  "percent": 83.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                },
+                {
+                  "label": "状态效果",
+                  "value_text": "8.3%",
+                  "percent": 83.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,646",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "M1928",
+              "subtitle": "冲锋枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%86%B2%E9%94%8B%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 78,416",
+                "RPM: 600"
+              ],
+              "stats": [
+                {
+                  "label": "冲锋枪伤害",
+                  "value_text": "11.2%",
+                  "percent": 74.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "14%",
+                  "percent": 66.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "切换速度",
+                  "value_text": "13.1%",
+                  "percent": 87.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "稳定之手",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/稳定之手.png"
+              },
+              "badges": [],
+              "price_text": "8,482",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "经典 RPK-74",
+              "subtitle": "轻机枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%BD%BB%E6%9C%BA%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 71,538",
+                "RPM: 600"
+              ],
+              "stats": [
+                {
+                  "label": "轻机枪伤害",
+                  "value_text": "11.1%",
+                  "percent": 74.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对离开掩体目标的伤害",
+                  "value_text": "7%",
+                  "percent": 58.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "对装甲的伤害",
+                  "value_text": "5%",
+                  "percent": 83.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "刺击",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/刺击.png"
+              },
+              "badges": [],
+              "price_text": "8,470",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "军规 M870",
+              "subtitle": "霰弹枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9C%B0%E5%BC%B9%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 703,672",
+                "RPM: 75"
+              ],
+              "stats": [
+                {
+                  "label": "霰弹枪伤害",
+                  "value_text": "11.1%",
+                  "percent": 74.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对装甲的伤害",
+                  "value_text": "9%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "准确度",
+                  "value_text": "8.9%",
+                  "percent": 74.2,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "报复之心",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/报复之心.png"
+              },
+              "badges": [],
+              "price_text": "8,482",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "军官的 M9A1",
+              "subtitle": "手枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 95,698",
+                "RPM: 350"
+              ],
+              "stats": [
+                {
+                  "label": "手枪伤害",
+                  "value_text": "7.9%",
+                  "percent": 52.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "9%",
+                  "percent": 90.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "雷霆一击",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/雷霆一击.png"
+              },
+              "badges": [],
+              "price_text": "5,655",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#ab5f00",
+              "title": "性能系统：电子",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%80%A7%E8%83%BD%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能加速",
+                  "value_text": "10.2%",
+                  "percent": 85.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,522",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear-mod",
+              "accent": "#770000",
+              "title": "攻击协定：暴击",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%94%BB%E5%87%BB%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "暴击伤害",
+                  "value_text": "10%",
+                  "percent": 83.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,518",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "无人机 · 扫描范围",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%97%A0%E4%BA%BA%E6%9C%BA.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "扫描范围",
+                  "value_text": "8%",
+                  "percent": 80.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,518",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "萤火虫 · 致盲效果持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%90%A4%E7%81%AB%E8%99%AB.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "致盲效果持续时间",
+                  "value_text": "6.1%",
+                  "percent": 81.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,524",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "粘弹 · 燃烧持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%B2%98%E5%BC%B9.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "燃烧持续时间",
+                  "value_text": "4%",
+                  "percent": 80.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,524",
+              "price_currency": "信用点"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "the-tower",
+      "name": "塔楼",
+      "name_en": "The Tower",
+      "region": "中央公园",
+      "banner": null,
+      "sections": [
+        {
+          "key": "gear",
+          "title": "护甲",
+          "cards": [
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "芬里斯集团公司",
+              "subtitle": "品牌组",
+              "type_label": "胸甲",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%8A%AC%E9%87%8C%E6%96%AF%E9%9B%86%E5%9B%A2%E5%85%AC%E5%8F%B8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%83%B8%E7%94%B2.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "10.6%",
+                  "percent": 70.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "7.5%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "武器控制力",
+                  "value_text": "6%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "猎头者",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/猎头者.png"
+              },
+              "badges": [],
+              "price_text": "6,216",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#ff2e2e",
+              "title": "灾祸装备",
+              "subtitle": "品牌组",
+              "type_label": "手套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%81%BE%E7%A5%B8%E8%A3%85%E5%A4%87.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "武器伤害",
+                  "value_text": "9.3%",
+                  "percent": 62.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "危害防护",
+                  "value_text": "7.9%",
+                  "percent": 79.0,
+                  "color": "#289eff",
+                  "is_core": false
+                },
+                {
+                  "label": "装甲回复",
+                  "value_text": "4479/s",
+                  "percent": 90.9,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,648",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear",
+              "accent": "#f18600",
+              "title": "哈瑙公司",
+              "subtitle": "品牌组",
+              "type_label": "枪套",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%93%88%E7%91%99%E5%85%AC%E5%8F%B8.png",
+              "type_icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%9E%AA%E5%A5%97.png",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能分阶",
+                  "value_text": "1",
+                  "percent": 100.0,
+                  "color": "#f6ff42",
+                  "is_core": true
+                },
+                {
+                  "label": "技能加速",
+                  "value_text": "9.9%",
+                  "percent": 82.5,
+                  "color": "#f6ff42",
+                  "is_core": false
+                },
+                {
+                  "label": "技能伤害",
+                  "value_text": "6.9%",
+                  "percent": 69.0,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "5,645",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "weapon",
+          "title": "武器",
+          "cards": [
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "军规AK-M",
+              "subtitle": "突击步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E7%AA%81%E5%87%BB%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 64,716",
+                "RPM: 600"
+              ],
+              "stats": [
+                {
+                  "label": "突击步枪伤害",
+                  "value_text": "9.8%",
+                  "percent": 65.3,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "生命值伤害",
+                  "value_text": "13.5%",
+                  "percent": 64.3,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击机率",
+                  "value_text": "8%",
+                  "percent": 84.2,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "停搏",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/停搏.png"
+              },
+              "badges": [],
+              "price_text": "8,476",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "SR-1",
+              "subtitle": "射手步枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E5%B0%84%E6%89%8B%E6%AD%A5%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 409,357",
+                "RPM: 60"
+              ],
+              "stats": [
+                {
+                  "label": "射手步枪伤害",
+                  "value_text": "10.8%",
+                  "percent": 72.0,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "爆头伤害",
+                  "value_text": "94%",
+                  "percent": 84.7,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "暴击伤害",
+                  "value_text": "7%",
+                  "percent": 70.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "坚决果断",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/坚决果断.png"
+              },
+              "badges": [],
+              "price_text": "8,479",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "战术 SASG-12 K",
+              "subtitle": "霰弹枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%9C%B0%E5%BC%B9%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 349,804",
+                "RPM: 180"
+              ],
+              "stats": [
+                {
+                  "label": "霰弹枪伤害",
+                  "value_text": "11.8%",
+                  "percent": 78.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "对装甲的伤害",
+                  "value_text": "9%",
+                  "percent": 75.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                },
+                {
+                  "label": "对离开掩体目标的伤害",
+                  "value_text": "8%",
+                  "percent": 80.0,
+                  "color": "#ff4242",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "短兵相接",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/短兵相接.png"
+              },
+              "badges": [],
+              "price_text": "8,483",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "weapon",
+              "accent": "#fba000",
+              "title": "Px4 Storm T 型",
+              "subtitle": "手枪",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%89%8B%E6%9E%AA.png",
+              "type_icon": "",
+              "stats_line": [
+                "DMG: 91,692",
+                "RPM: 380"
+              ],
+              "stats": [
+                {
+                  "label": "手枪伤害",
+                  "value_text": "11.2%",
+                  "percent": 74.7,
+                  "color": "#ff4242",
+                  "is_core": true
+                },
+                {
+                  "label": "装弹速度",
+                  "value_text": "8.9%",
+                  "percent": 74.2,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": {
+                "name": "软肋",
+                "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Talent%20Icon/软肋.png"
+              },
+              "badges": [],
+              "price_text": "5,655",
+              "price_currency": "信用点"
+            }
+          ]
+        },
+        {
+          "key": "mod",
+          "title": "配件",
+          "cards": [
+            {
+              "kind": "gear-mod",
+              "accent": "#fba000",
+              "title": "装备模组 · 无属性",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%A3%85%E5%A4%87%E7%B3%BB%E7%BB%9F%E6%94%B9%E9%80%A0%E6%A8%A1%E5%9D%97.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,523",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear-mod",
+              "accent": "#003f73",
+              "title": "防御系统：修复",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%98%B2%E5%BE%A1%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "混乱抗性",
+                  "value_text": "8.2%",
+                  "percent": 82.0,
+                  "color": "#289eff",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,515",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "gear-mod",
+              "accent": "#ab5f00",
+              "title": "性能系统：辅助",
+              "subtitle": "护甲模组",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%80%A7%E8%83%BD%E5%8D%8F%E5%AE%9A.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "技能加速",
+                  "value_text": "5.1%",
+                  "percent": 42.5,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "3,535",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "脉冲 · 生命值",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E8%84%89%E5%86%B2.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "生命值",
+                  "value_text": "14.9%",
+                  "percent": 80.1,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,523",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "无人机 · 持续时间",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E6%97%A0%E4%BA%BA%E6%9C%BA.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "持续时间",
+                  "value_text": "6.2%",
+                  "percent": 82.7,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,516",
+              "price_currency": "信用点"
+            },
+            {
+              "kind": "skill-mod",
+              "accent": "#fba000",
+              "title": "陷阱 · 电击半径",
+              "subtitle": "技能配件",
+              "type_label": "",
+              "icon": "https://fastly.jsdelivr.net/gh/MuFen-mker/astrbot_plugin_TheDivision2_DataAPI@main/assets/Main%20icons/%E9%99%B7%E9%98%B1.png",
+              "type_icon": "",
+              "stats_line": [],
+              "stats": [
+                {
+                  "label": "电击半径",
+                  "value_text": "6.1%",
+                  "percent": 81.3,
+                  "color": "#f6ff42",
+                  "is_core": false
+                }
+              ],
+              "talent": null,
+              "badges": [],
+              "price_text": "4,524",
+              "price_currency": "信用点"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

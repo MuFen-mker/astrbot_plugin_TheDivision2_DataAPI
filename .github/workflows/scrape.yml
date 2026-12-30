@@ -1,16 +1,26 @@
-name: Scrape Division Vendor Data
+name: Scrape Weekly Vendor Reset
 
 on:
   schedule:
-    - cron: '30 7,8,9,10 * * 2'
+    # 每周二 09:30 / 10:30 / 11:30 UTC，覆盖数据发布后的时段
+    - cron: '30 9 * * 2'
+    - cron: '30 10 * * 2'
+    - cron: '30 11 * * 2'
+    # 每日 12:30 UTC 兜底，处理发布延迟或临时失败
+    - cron: '30 12 * * *'
   workflow_dispatch:
 
 permissions:
-  contents: write   # 授予写入仓库的权限
+  contents: write
+
+concurrency:
+  group: scrape-weekly-vendors
+  cancel-in-progress: false
 
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -20,16 +30,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install dependencies
-        run: pip install -r requirements.txt
-
-      - name: Run scraper
+      - name: Fetch and translate weekly vendors
         run: python weekly.py
 
       - name: Commit and push if changed
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
-          git add all_vendors.json
-          git diff --staged --quiet || git commit -m "Auto-update vendor data: $(date -u +'%Y-%m-%d %H:%M:%S')"
+          git add weekly_vendors.json
+          if git diff --staged --quiet; then
+            echo "weekly_vendors.json unchanged"
+            exit 0
+          fi
+          git commit -m "Auto-update weekly vendors: $(date -u +'%Y-%m-%d %H:%M:%S UTC')"
           git push
